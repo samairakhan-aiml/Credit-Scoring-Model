@@ -87,12 +87,17 @@ The following algorithms were implemented:
 The notebook includes the following visualizations:
 
 - Model Accuracy Comparison
+  
 <img width="695" height="529" alt="image" src="https://github.com/user-attachments/assets/c0d1c691-a34e-420d-9af7-94573f17a805" />
 
+
 - Random Forest Confusion Matrix
+  
 <img width="589" height="516" alt="image" src="https://github.com/user-attachments/assets/97baeeb9-ee43-4b0d-b947-22fcf639aab1" />
 
-- Feature Importance Graph (Top 10 Features)
+
+- Feature Importance Graph
+  
 <img width="962" height="759" alt="image" src="https://github.com/user-attachments/assets/23ffe179-6263-4aa8-b482-f0ed451a656f" />
 
 ---
