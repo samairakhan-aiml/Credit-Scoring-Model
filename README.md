@@ -1,4 +1,4 @@
-# Credit Scoring Model using Machine Learning
+# Credit Scoring Model
 
 ## 📌 Project Overview
 
