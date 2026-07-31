@@ -160,7 +160,7 @@ CodeAlpha_CreditScoring/
 Clone the repository:
 
 ```bash
-git clone <repository-link>
+git clone https://github.com/samairakhan-aiml/Credit-Scoring-Model
 ```
 
 Install the required libraries:
